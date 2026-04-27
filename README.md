@@ -1,3 +1,5 @@
+<img width="1738" height="905" alt="Auto-Spec" src="https://github.com/user-attachments/assets/f16b0339-feea-4d38-8ac0-a52774948429" />
+
 # Auto Spec
 
 An Agent skill for **Spec-Driven Development** with disposable specs.
