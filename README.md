@@ -6,6 +6,24 @@ An Agent skill for **Spec-Driven Development** with disposable specs.
 
 Write specs before coding, or extract them from existing code when needed.
 
+## Install Skill
+```bash
+# Install to specific agents
+npx skills add yuanyan/auto-spec -a claude-code -a opencode
+
+# Install all skills from a repo to all agents
+npx skills add yuanyan/auto-spec --all
+
+# Install global to all agents
+npx skills add yuanyan/auto-spec --all --global
+
+# Update skill
+npx skills update auto-spec
+
+# Remove skill
+npx skills remove auto-spec
+```
+
 ## 🎯 When to Use
 
 Trigger this skill when you want to:
